@@ -1,0 +1,29 @@
+﻿@model IEnumerable<labTask06_01_Alvee.Models.Customers>
+
+@{
+    ViewData["Title"] = "Customers List";
+}
+
+<h2>Customers List</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Add New Customer</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Customer Name</th>
+            <th>Contact</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var customer in Model)
+        {
+            <tr>
+                <td>@customer.CustomerName</td>
+                <td>@customer.Contact</td>
+            </tr>
+        }
+    </tbody>
+</table>

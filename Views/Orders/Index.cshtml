@@ -1,0 +1,37 @@
+﻿@model IEnumerable<labTask06_01_Alvee.Models.Orders>
+
+@{
+    ViewData["Title"] = "Orders List";
+}
+
+<h1>Orders</h1>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Book</th>
+            <th>Shop</th>
+            <th>Quantity</th>
+            <th>Order Date</th>
+            <th>Total Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var order in Model)
+        {
+            <tr>
+                <td>@order.OrderId</td>
+                <td>@order.Customers?.CustomerName</td>
+                <td>@order.BookShop?.Books?.Title</td>
+                <td>@order.BookShop?.Shops?.ShopName</td>
+                <td>@order.Quantity</td>
+                <td>@order.OrderDate.Date.ToShortDateString()</td>
+                <td>@order.TotalPrice.ToString("C")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Create" class="btn btn-primary">Create New Order</a>
