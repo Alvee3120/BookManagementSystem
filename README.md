@@ -1,4 +1,6 @@
-
+<h4>Tools I have used here : </h4>
+<h6>Supabase For database</h6>
+<h6>ASP.NET CORE MVC </h6>
 <img width="975" height="344" alt="image" src="https://github.com/user-attachments/assets/a9474057-2b24-4d12-aa41-89ce5c039308" />
 <img width="975" height="287" alt="image" src="https://github.com/user-attachments/assets/ba61d541-2205-48cc-ac98-8d58b74e568f" />
 <img width="975" height="333" alt="image" src="https://github.com/user-attachments/assets/035f0d91-a35d-48a2-a5a9-3f902b5468ce" />
